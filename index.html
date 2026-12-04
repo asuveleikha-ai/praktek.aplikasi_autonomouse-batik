@@ -1,42 +1,39 @@
-@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap');
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
-
-:root{
-  --surface:#fffaf2;
-  --surface-2:#ffffff;
-  --ink:#171a2c;
-  --muted:#5d6378;
-  --line:#e8e2f5;
-  --violet:#6d5df6;
-  --blue:#2f8cff;
-  --gold:#f2b705;
-  --green:#15a76c;
-  --soft-violet:#efeaff;
-  --soft-blue:#e8f4ff;
-  --soft-gold:#fff5cb;
-  --soft-green:#e4f8ef;
-}
-@media (prefers-color-scheme: dark){
-  :root{
-    --surface:#171826;
-    --surface-2:#22253a;
-    --ink:#f8f7ff;
-    --muted:#c3c5dc;
-    --line:#3c4264;
-    --soft-violet:#332d60;
-    --soft-blue:#203a59;
-    --soft-gold:#4a3f1c;
-    --soft-green:#1e4636;
-  }
-}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--surface);color:var(--ink);font-family:"Plus Jakarta Sans",system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
-.font-display{font-family:"Fraunces",Georgia,serif}
-.glass{background:rgba(255,255,255,.78);backdrop-filter:blur(18px);border:1px solid rgba(255,255,255,.9);box-shadow:0 18px 50px rgba(66,50,145,.10)}
-.float-card{box-shadow:0 24px 60px rgba(60,44,134,.13);border:1px solid rgba(255,255,255,.9)}
-.hero-grid{background-image:linear-gradient(rgba(89,68,190,.09) 1px,transparent 1px),linear-gradient(90deg,rgba(89,68,190,.09) 1px,transparent 1px);background-size:34px 34px;mask-image:linear-gradient(to bottom,black,transparent 92%)}
-a{color:inherit}
-::selection{background:#f2b705;color:#171a2c}
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GENIOS Guardian - Practical Application</title>
+<style>
+body{font-family:system-ui,Arial,sans-serif;background:#0f172a;color:#fff;margin:0;padding:20px}
+h1{font-size:26px;margin:0 0 6px}.sub{color:#94a3b8;margin-bottom:18px}
+.card{background:#1e293b;border:1px solid #334155;border-radius:14px;padding:16px;margin-bottom:12px}
+.btn{display:inline-block;background:#22c55e;color:#000;padding:14px 18px;border-radius:12px;font-weight:800;text-decoration:none;margin:6px 6px 0 0}
+.btn2{display:inline-block;background:#334155;color:#fff;padding:14px 18px;border-radius:12px;font-weight:700;text-decoration:none;margin:6px 6px 0 0}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:600px){.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<h1>GENIOS Guardian - Practical Application</h1>
+<div class="sub">Autonomous Factory 8in1 - Mengawasi, Maintaining, Menjaga, Mengendalikan<br>Keputusan yang baik tidak lahir dari kecepatan, melainkan dari kejernihan.</div>
+<div class="card">
+<h2>Neural Index - Pantau Pabrik LIVE</h2>
+<p>Ketel Uap, Stop Kran Hybrid, Glassmeter Isometrik, Turbin Turbo, Alternator + DC, PLN, Pompa + IPAL, ESP32S3 - semua terkoneksi WiFi.</p>
+<a class="btn" href="index_neural.html">BUKA NEURAL INDEX - PANTAU PABRIK LIVE</a>
+<a class="btn2" href="https://github.com/AIchaliveret/batik-guard-8in1" target="_blank">LIHAT OBYEK: batik-guard-8in1</a>
+</div>
+<div class="grid">
+<div class="card"><h3>Mata - Infrared + Meta AI</h3><p>Baca suhu, volume, RPM, Watt. Mata langsung.</p></div>
+<div class="card"><h3>Otak - Jadwal Otomatis</h3><p>Putuskan aman / warning / emergency. Tercatat.</p></div>
+<div class="card"><h3>Tangan - Stop Kran Hybrid</h3><p>Otomatis / Manual / Remote. Bertindak.</p></div>
+<div class="card"><h3>Mulut - Buzzer + Voice</h3><p>Laporkan warning. Hijau / Kuning 1 / Kuning 2 / Kuning 3 / Merah.</p></div>
+</div>
+<div class="card"><h3>2 Pilihan Jual - Ruang Intelligent Market</h3>
+<p><b>1. Premium - Tidak dijual murah:</b> Observasi + Podcast Intelligent Market + Autonomous full terkoneksi. Harga awal untuk rakit semuanya.</p>
+<p><b>2. Murah - Untuk pedagang market:</b> Langganan disesuaikan murah. Observasi + Podcast Intelligent Market saja.</p>
+<p>Pembeli bisa pilih: Terhubung atau Tidak Terhubung. Intinya tetap Ruang Intelligent Market.</p>
+</div>
+<div class="card"><p>Team: GENIOS Guardian - Tuan Cin, Nishanth Ponugoti, Tony Wijaya<br>Submission Utama AGENT STACK 48<br>Obyek: batik-guard-8in1 | Pengamat: repo ini</p></div>
+</body>
+</html>
