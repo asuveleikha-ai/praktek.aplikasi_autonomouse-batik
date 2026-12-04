@@ -1,1 +1,41 @@
-<!DOCTYPE html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>MODUL 1 — NEURAL: Ruang Analisis</title><style>body{font-family:system-ui,Arial;margin:0;background:#071322;color:#eaf6ff}header{padding:24px;background:linear-gradient(90deg,#0f4c81,#00a8a0)}.wrap{max-width:900px;margin:0 auto;padding:20px}.card{background:#0d2238;border:1px solid #1e4a6b;border-radius:14px;padding:18px;margin:14px 0}a{color:#7dd3ff}</style></head><body><header><h1>aichaliveret company — aichaliveret by meta.ai</h1><p>Practical Application — SaaS System for Market Intelligence & Decision Support</p><p><b>MODUL 1 — NEURAL: Ruang Analisis</b></p></header><div class="wrap"><div class="card"><h2>Ruang Rakit & Observasi</h2><p>Di sini kita merakit alat-alat: Tungku Raksasa, Kettel Uap 500L, Turbin DC 1.5 kW, Pipa Galvalum + Stainless 2-3cm, Kompor Lilin, Canting Cap Tembaga 20x20 / 30x30 / 20x30 / 10x15, Sensor Infrared IMX219, ESP32 / Arduino, Servo.</p><p>Kita menyimak, memahami, memprediksi. Kalau panas sekian, tekanan sekian, suhu lilin sekian — apa yang terjadi? Kita belajar dari deteksi dan sensor observasi agar kita dan market mendapatkan kenyamanan, keamanan, dan pembelajaran.</p></div><div class="card"><h3>Checklist Observasi Neural</h3><ul><li>Tekanan Kettel — aman / waspada / release pluit</li><li>Suhu Lilin Parafin + Siongka — target 90-95C, di bawah 100C, meresap ke pori Mori</li><li>Deteksi Infrared — titik panas Tungku, Kettel, Kompor</li><li>Verifikasi MCB — Heavy Industry 50A / 10mm2, House 21A / 2.5mm2, AC Board 14A / 1mm2</li><li>IPAL — Grease Trap, Netralisasi pH, Filtrasi Multi-Layer, Pemda</li></ul></div><p><a href="index.html">Kembali ke index.html</a> | <a href="index_neural.html">Neural</a> | <a href="index_classic.html">Classic Podcast</a> | <a href="teknis_pabrik_information.html">Teknis Pabrik Information</a> | <a href="laporan_akuntabilitas.html">Laporan & Akuntabilitas</a></p><p style="font-size:12px;color:#9db8cc">Sistem ini tidak memberikan instruksi beli/jual. Hanya skenario observasi, tingkat keyakinan, dan risiko.</p></div></body></html>
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=JetBrains+Mono:wght@500;700&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root{
+  --bg:#0a0d0b;
+  --surface:#121713;
+  --surface-2:#1a211c;
+  --line:#303a33;
+  --line-2:#46534a;
+  --text:#eef3ef;
+  --muted:#9dada2;
+  --green:#2fe36a;
+  --yellow:#ffcf24;
+  --orange:#ff8a1d;
+  --red:#ff3b30;
+  --cyan:#35d7ff;
+  --amber:#ffb020;
+}
+*{box-sizing:border-box}
+html,body,#root{margin:0;min-height:100%;background:var(--bg);color:var(--text)}
+body{font-family:"Barlow Condensed",system-ui,sans-serif}
+.mono{font-family:"JetBrains Mono",monospace}
+button{font-family:inherit}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid var(--cyan);outline-offset:2px}
+@keyframes blink{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.25;transform:scale(.72)}}
+@keyframes pulseLine{0%{transform:translateX(0)}100%{transform:translateX(8px)}}
+@keyframes scan{0%{top:8%}100%{top:88%}}
+@keyframes steam{0%{opacity:0;transform:translateY(0) scale(.7)}30%{opacity:.75}100%{opacity:0;transform:translateY(-28px) scale(1.4)}}
+@keyframes spinSlow{to{transform:rotate(360deg)}}
+.live-dot{animation:blink 1s infinite}
+.scan-line{animation:scan 2.8s ease-in-out infinite alternate}
+.spin-slow{animation:spinSlow 1.6s linear infinite}
+.steam{animation:steam 2.2s ease-out infinite}
+input[type=range]{accent-color:var(--cyan);width:100%}
+.no-scrollbar::-webkit-scrollbar{display:none}
+.no-scrollbar{scrollbar-width:none}
+@media (prefers-color-scheme: dark){
+  :root{--bg:#0a0d0b;--surface:#121713}
+}
