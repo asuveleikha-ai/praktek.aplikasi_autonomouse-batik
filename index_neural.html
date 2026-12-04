@@ -1,33 +1,36 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>GENIOS Guardian - Neural Index 8in1</title>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GENIOS Guardian - Neural Index 8in1 V2 - Aktif</title>
 <style>
 body{font-family:system-ui,Arial,sans-serif;background:#0f172a;color:#fff;margin:0;padding:16px}
-h1{font-size:22px;margin:0 0 4px} .sub{color:#94a3b8;font-size:13px;margin-bottom:14px}
-.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+a.back{display:inline-block;background:#fff;color:#000;padding:10px 14px;border-radius:10px;font-weight:800;text-decoration:none;margin-bottom:12px}
+h1{font-size:22px;margin:0 0 4px}.sub{color:#94a3b8;font-size:13px;margin-bottom:12px}
+.arch{background:#1e293b;border:1px solid #22c55e;border-radius:12px;padding:12px;font-size:13px;margin-bottom:12px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
 .tabs button{background:#1e293b;color:#fff;border:1px solid #334155;padding:10px 14px;border-radius:10px;cursor:pointer}
 .tabs button.active{background:#22c55e;color:#000;font-weight:700}
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .card{background:#1e293b;border:1px solid #334155;border-radius:14px;padding:14px}
-.card h3{margin:0 0 8px;font-size:16px}
-.lamp{width:16px;height:16px;border-radius:50%;display:inline-block;margin-right:6px}
-.green{background:#22c55e}.yellow1{background:#facc15}.yellow2{background:#f59e0b}.yellow3{background:#ef4444}.red{background:#dc2626}
+.card h3{margin:0 0 8px}.lamp{width:14px;height:14px;border-radius:50%;display:inline-block;margin-right:6px}.green{background:#22c55e}.yellow{background:#facc15}.red{background:#ef4444}
 .btn{background:#22c55e;color:#000;border:0;padding:10px 12px;border-radius:10px;font-weight:700;cursor:pointer;margin:4px 4px 0 0}
 .btn2{background:#334155;color:#fff;border:0;padding:10px 12px;border-radius:10px;cursor:pointer;margin:4px 4px 0 0}
-.cam{background:#0b1220;border:1px dashed #475569;border-radius:10px;padding:18px;text-align:center;margin:8px 0}
-.live{color:#f87171;font-weight:700;font-size:12px}
-.bar{height:14px;background:#0b1220;border-radius:8px;overflow:hidden;margin:8px 0}
-.fill{height:100%;background:#22c55e;width:60%}
-.log{background:#0b1220;border-radius:10px;padding:10px;font-size:13px;color:#cbd5e1;margin-top:12px}
+.btnred{background:#ef4444;color:#fff;border:0;padding:10px 12px;border-radius:10px;font-weight:700;cursor:pointer;margin:4px 4px 0 0}
+.cam{background:#0b1220;border:1px dashed #475569;border-radius:10px;padding:16px;text-align:center;margin:8px 0}
+.log{background:#0b1220;border-radius:10px;padding:10px;font-size:13px;color:#cbd5e1;margin-top:12px;max-height:220px;overflow:auto}
+.bar{height:14px;background:#0b1220;border-radius:8px;overflow:hidden;margin:8px 0}.fill{height:100%;background:#22c55e;width:60%}
 @media(max-width:600px){.grid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
-<h1>GENIOS Guardian - Neural Index 8in1</h1>
-<div class="sub">Semua Aktif Terpantau | WiFi: Terkoneksi | Mata: Infrared + Meta AI | Obyek: batik-guard-8in1</div>
+<a class="back" href="index.html">← KEMBALI KE HALAMAN UTAMA</a>
+<h1>GENIOS Guardian - Neural Index 8in1 - V2 AKTIF</h1>
+<div class="sub">Semua Aktif Terpantau | WiFi: Terkoneksi (Mode Demo MCP) | Obyek: batik-guard-8in1</div>
+<div class="arch"><b>Arsitektur MCP:</b> Neural Index (Host) → MCP Client → <b>GENIOS MCP Server</b> → WiFi → ESP32S3 8in1<br>
+Tools: <code>baca_sensor</code> | <code>buka_kran</code> | <code>tutup_kran</code> | <code>set_pwm</code> | <code>set_jadwal</code> | <code>buzzer</code> | <code>voice_warning</code><br>
+Resources: <code>ketel/status</code> | <code>glassmeter/volume</code> | <code>turbin/rpm</code> | <code>log/terakhir</code> | Prompts: <code>cek_keselamatan</code></div>
+
 <div class="tabs">
 <button class="active" onclick="show(1,this)">1. Ruang Kerja / Ketel</button>
 <button onclick="show(2,this)">2. Keran + Glassmeter</button>
@@ -37,55 +40,79 @@ h1{font-size:22px;margin:0 0 4px} .sub{color:#94a3b8;font-size:13px;margin-botto
 
 <div id="p1">
 <div class="grid">
-<div class="card"><h3>KAMERA 1 - Ketel Uap Depan</h3><div class="cam"><span class="live">● LIVE</span><br>Ketel Uap 2x250L<br><small>4 sudut terpantau</small></div><button class="btn2" onclick="beep()">GANTI SUDUT</button><button class="btn2" onclick="beep()">FULLSCREEN</button></div>
-<div class="card"><h3>Status Ketel</h3><p><span class="lamp green"></span> Hijau - Aman | Suhu: 178 C | Tekanan: 2.1 bar</p><button class="btn" onclick="beep()">BUNYIKAN BEEP</button><button class="btn2" onclick="alert('Voice: Perhatian, suhu naik - Kuning 1')">VOICE WARNING</button><div class="bar"><div class="fill"></div></div><small>Grafik kecil suhu ketel</small></div>
-</div>
-<div class="grid" style="margin-top:12px">
-<div class="card"><h3>KAMERA 2 - Turbin Kiri</h3><div class="cam">● LIVE</div></div>
-<div class="card"><h3>KAMERA 3 - Turbin Kanan</h3><div class="cam">● LIVE</div></div>
-<div class="card"><h3>KAMERA 4 - Pipa Atas</h3><div class="cam">● LIVE</div></div>
-<div class="card"><h3>KAMERA 5 - Pipa Bawah / Jambangan</h3><div class="cam">● LIVE</div></div>
+<div class="card"><h3>MATA - Infrared + Meta AI</h3><p>Status Mata: <span id="mataStatus"><span class="lamp green"></span> AKTIF - Memindai</span></p><p>Suhu: <b id="suhu">178 C</b> | Tekanan: <b id="tekanan">2.1 bar</b></p><button class="btn" onclick="mcpCall('baca_sensor',{alat:'ketel'})">SCAN INFRARED SEKARANG</button><button class="btn2" onclick="mcpCall('baca_sensor',{alat:'glassmeter'})">SCAN GLASSMETER</button><div class="cam">● LIVE - Ketel Uap 2x250L<br><small>Kamera 1-5: Depan, Turbin Kiri, Turbin Kanan, Pipa Atas, Pipa Bawah</small></div><button class="btn2" onclick="gantiSudut()">GANTI SUDUT</button></div>
+<div class="card"><h3>OTAK - Jadwal Otomatis</h3><p>Mode: <b id="modeOtak">OTOMATIS</b> | Jadwal Aktif: <b id="jadwal">Cek tiap 2 detik</b></p><button class="btn" onclick="mcpCall('set_jadwal',{mode:'otomatis'})">AKTIFKAN JADWAL OTOMATIS</button><button class="btn2" onclick="mcpCall('set_jadwal',{mode:'manual'})">MODE MANUAL</button><button class="btn2" onclick="cekKeselamatan()">CEK KESELAMATAN (Prompt MCP)</button><p id="hasilOtak">Otak siap memutuskan aman / warning / emergency.</p></div>
 </div>
 </div>
 
 <div id="p2" style="display:none">
 <div class="grid">
-<div class="card"><h3>Kontrol Stop Kran</h3>
-<p><b>Kran Utama Ketel:</b> OTOMATIS <span class="lamp green"></span> <button class="btn" onclick="beep()">BUKA</button> <button class="btn2" onclick="beep()">TUTUP</button></p>
-<p><b>Kran Pipa Uap:</b> HYBRID <span class="lamp green"></span> <button class="btn" onclick="beep()">BUKA</button> <button class="btn2" onclick="beep()">TUTUP</button></p>
-<p><b>Kran Air Dingin:</b> OTOMATIS <span class="lamp green"></span> <button class="btn" onclick="beep()">BUKA</button> <button class="btn2" onclick="beep()">TUTUP</button></p>
-<p><b>Kran Buang ke Jambangan:</b> MANUAL <span class="lamp yellow1"></span> <button class="btn" onclick="beep()">BUKA</button> <button class="btn2" onclick="beep()">TUTUP</button></p>
+<div class="card"><h3>TANGAN - Stop Kran Hybrid</h3>
+<p><b>Kran Utama Ketel:</b> <span id="kranUtama">TERTUTUP - Otomatis</span> <button class="btn" onclick="mcpCall('buka_kran',{kran:'utama'})">BUKA</button> <button class="btn2" onclick="mcpCall('tutup_kran',{kran:'utama'})">TUTUP</button></p>
+<p><b>Kran Pipa Uap:</b> <span id="kranUap">TERTUTUP - Hybrid</span> <button class="btn" onclick="mcpCall('buka_kran',{kran:'uap'})">BUKA</button> <button class="btn2" onclick="mcpCall('tutup_kran',{kran:'uap'})">TUTUP</button></p>
+<p><b>Kran Air Dingin:</b> <span id="kranDingin">TERTUTUP - Otomatis</span> <button class="btn" onclick="mcpCall('buka_kran',{kran:'dingin'})">BUKA</button> <button class="btn2" onclick="mcpCall('tutup_kran',{kran:'dingin'})">TUTUP</button></p>
+<p><b>Kran Buang ke Jambangan:</b> <span id="kranBuang">TERTUTUP - Manual</span> <button class="btn" onclick="mcpCall('buka_kran',{kran:'buang'})">BUKA</button> <button class="btn2" onclick="mcpCall('tutup_kran',{kran:'buang'})">TUTUP</button></p>
+<small>Semua perubahan kran tercatat di LOG dengan jam + siapa + kenapa.</small>
 </div>
-<div class="card"><h3>Glassmeter Isometrik</h3><p>Volume: <b>150L / 250L</b> | Level: 3/5 | Terukur Infrared</p><input type="range" min="0" max="250" value="150" style="width:100%" oninput="document.getElementById('vol').innerText=this.value+'L'"><p>Volume: <span id="vol">150L</span></p><div class="bar"><div class="fill" style="width:60%"></div></div><small>Meta AI Mata - Deteksi Infrared</small></div>
+<div class="card"><h3>Glassmeter Isometrik - MATA</h3><p>Volume: <b id="volText">150L / 250L</b> | Level: 3/5 | Terukur Infrared</p><input type="range" min="0" max="250" value="150" style="width:100%" oninput="updateVol(this.value)"><div class="bar"><div class="fill" id="volBar" style="width:60%"></div></div><button class="btn" onclick="mcpCall('baca_sensor',{alat:'glassmeter'})">SCAN ULANG INFRARED</button></div>
 </div>
 </div>
 
 <div id="p3" style="display:none">
 <div class="grid">
-<div class="card"><h3>Turbin Turbo</h3><p>RPM: <b>2800</b> | PWM: 72%</p><button class="btn" onclick="beep()">START</button><button class="btn2" onclick="beep()">STOP</button><button class="btn2" onclick="beep()">KURANGI PWM</button><button class="btn2" onclick="beep()">TAMBAH PWM</button></div>
-<div class="card"><h3>Alternator + DC</h3><p>DC: <b>2600W</b> | PLN: ON</p><button class="btn" onclick="beep()">PINDAH KE DC</button><button class="btn2" onclick="beep()">PINDAH KE PLN</button></div>
+<div class="card"><h3>Turbin Turbo - TANGAN</h3><p>RPM: <b id="rpm">2800</b> | PWM: <b id="pwm">72%</b></p><button class="btn" onclick="mcpCall('set_pwm',{nilai:80})">START / TAMBAH PWM</button><button class="btn2" onclick="mcpCall('set_pwm',{nilai:50})">KURANGI PWM</button><button class="btnred" onclick="mcpCall('set_pwm',{nilai:0})">STOP TURBIN</button></div>
+<div class="card"><h3>Alternator + DC / PLN</h3><p>DC: <b id="dc">2600W</b> | PLN: <b id="pln">ON</b></p><button class="btn" onclick="mcpCall('pindah_listrik',{ke:'DC'})">PINDAH KE DC</button><button class="btn2" onclick="mcpCall('pindah_listrik',{ke:'PLN'})">PINDAH KE PLN</button></div>
 </div>
 </div>
 
 <div id="p4" style="display:none">
 <div class="grid">
-<div class="card"><h3>1. Ketel Uap</h3><span class="lamp green"></span> Aman <button class="btn2" onclick="beep()">KONTROL</button></div>
-<div class="card"><h3>2. Pipa + Stop Kran</h3><span class="lamp green"></span> Aman <button class="btn2" onclick="beep()">KONTROL</button></div>
-<div class="card"><h3>3. Glassmeter</h3><span class="lamp green"></span> 150L <button class="btn2" onclick="beep()">KONTROL</button></div>
-<div class="card"><h3>4. Turbin Turbo</h3><span class="lamp green"></span> 2800 RPM <button class="btn2" onclick="beep()">KONTROL</button></div>
-<div class="card"><h3>5. Alternator + DC</h3><span class="lamp green"></span> 2600W <button class="btn2" onclick="beep()">KONTROL</button></div>
-<div class="card"><h3>6. PLN</h3><span class="lamp green"></span> ON <button class="btn2" onclick="beep()">KONTROL</button></div>
-<div class="card"><h3>7. Pompa + IPAL</h3><span class="lamp green"></span> Aman <button class="btn2" onclick="beep()">KONTROL</button></div>
-<div class="card"><h3>8. ESP32S3 Pusat</h3><span class="lamp green"></span> Terkoneksi <button class="btn2" onclick="beep()">KONTROL</button></div>
+<div class="card"><h3>1. Ketel Uap</h3><span id="s1"><span class="lamp green"></span> Aman</span> <button class="btn2" onclick="mcpCall('baca_sensor',{alat:'ketel'})">KONTROL</button></div>
+<div class="card"><h3>2. Pipa + Stop Kran</h3><span id="s2"><span class="lamp green"></span> Aman</span> <button class="btn2" onclick="mcpCall('buka_kran',{kran:'uap'})">KONTROL</button></div>
+<div class="card"><h3>3. Glassmeter</h3><span id="s3"><span class="lamp green"></span> 150L</span> <button class="btn2" onclick="mcpCall('baca_sensor',{alat:'glassmeter'})">KONTROL</button></div>
+<div class="card"><h3>4. Turbin Turbo</h3><span id="s4"><span class="lamp green"></span> 2800 RPM</span> <button class="btn2" onclick="mcpCall('set_pwm',{nilai:72})">KONTROL</button></div>
+<div class="card"><h3>5. Alternator + DC</h3><span id="s5"><span class="lamp green"></span> 2600W</span> <button class="btn2" onclick="mcpCall('pindah_listrik',{ke:'DC'})">KONTROL</button></div>
+<div class="card"><h3>6. PLN</h3><span id="s6"><span class="lamp green"></span> ON</span> <button class="btn2" onclick="mcpCall('pindah_listrik',{ke:'PLN'})">KONTROL</button></div>
+<div class="card"><h3>7. Pompa + IPAL</h3><span id="s7"><span class="lamp green"></span> Aman</span> <button class="btn2" onclick="mcpCall('buka_kran',{kran:'buang'})">KONTROL</button></div>
+<div class="card"><h3>8. ESP32S3 Pusat</h3><span id="s8"><span class="lamp green"></span> Terkoneksi</span> <button class="btn2" onclick="mcpCall('baca_sensor',{alat:'pusat'})">KONTROL</button></div>
 </div>
-<div class="card" style="margin-top:12px"><h3>CCTV Security - Semua Sisi Teramati</h3><p>Kamera bergantian otomatis 10 detik per kamera: Ruang Kerja, Pintu, Gudang, Jambangan</p></div>
+<div class="card" style="margin-top:12px"><h3>MULUT - Buzzer + Voice + CCTV</h3><p>CCTV: Kamera bergantian otomatis 10 detik: Ruang Kerja, Pintu, Gudang, Jambangan</p><button class="btn" onclick="mcpCall('buzzer',{level:'hijau'})">BEEP HIJAU - Aman</button><button class="btn2" onclick="mcpCall('voice_warning',{level:'kuning1'})">VOICE KUNING 1</button><button class="btnred" onclick="mcpCall('voice_warning',{level:'merah'})">VOICE MERAH - EMERGENCY</button></div>
 </div>
 
-<div class="log"><b>LOG Otomatis:</b><br>10:02 - Infrared deteksi suhu naik - Otak turunkan PWM - Tangan buka kran 50% - Mulut: Voice Warning Kuning 1<br><br><b>Warning:</b> Hijau=Aman | Kuning 1=Ringan | Kuning 2=Sedang | Kuning 3=Diabaikan | Merah=Emergency STOP OTOMATIS + Air dingin ke Jambangan &gt; IPAL</div>
+<div class="log" id="log"><b>LOG Otomatis - MCP tools/call:</b><br>10:02 - Sistem siap. Host terkoneksi ke GENIOS MCP Server (Mode Demo).<br></div>
 
 <script>
+let sudut=1;
 function show(n,el){[1,2,3,4].forEach(i=>document.getElementById('p'+i).style.display=(i===n?'block':'none'));document.querySelectorAll('.tabs button').forEach(b=>b.classList.remove('active'));el.classList.add('active')}
-function beep(){try{var c=new (window.AudioContext||window.webkitAudioContext)();var o=c.createOscillator();var g=c.createGain();o.connect(g);g.connect(c.destination);o.frequency.value=880;o.start();g.gain.exponentialRampToValueAtTime(0.0001,c.currentTime+0.3);}catch(e){}}
+function addLog(t){let d=new Date();let jam=d.getHours()+':'+String(d.getMinutes()).padStart(2,'0');document.getElementById('log').innerHTML+='<br>'+jam+' - '+t;document.getElementById('log').scrollTop=9999}
+function beep(f=880){try{var c=new (window.AudioContext||window.webkitAudioContext)();var o=c.createOscillator();var g=c.createGain();o.connect(g);g.connect(c.destination);o.frequency.value=f;o.start();g.gain.exponentialRampToValueAtTime(0.0001,c.currentTime+0.3);}catch(e){}}
+function speak(txt){try{let u=new SpeechSynthesisUtterance(txt);u.lang='id-ID';speechSynthesis.speak(u);}catch(e){}}
+function gantiSudut(){sudut=sudut%5+1;addLog('MATA: Ganti sudut kamera ke Kamera '+sudut+' - tools/call baca_sensor kamera');beep(660)}
+function updateVol(v){document.getElementById('volText').innerText=v+'L / 250L';document.getElementById('volBar').style.width=(v/250*100)+'%';document.getElementById('s3').innerHTML='<span class="lamp green"></span> '+v+'L'}
+function cekKeselamatan(){document.getElementById('hasilOtak').innerText='Prompt cek_keselamatan: Suhu 178C, Tekanan 2.1 bar, Volume 150L - KESIMPULAN: AMAN. Lanjutkan jadwal. Jika suhu >200C, Otak akan turunkan PWM + buka kran dingin.';addLog('OTAK: Prompt cek_keselamatan dijalankan - Hasil: AMAN');beep(880)}
+function mcpCall(tool,args){
+  // Simulasi MCP: tools/call {name: tool, arguments: args}
+  addLog('MCP tools/call: '+tool+' '+JSON.stringify(args));
+  if(tool==='baca_sensor'){
+    if(args.alat==='ketel'){let s=170+Math.floor(Math.random()*20);document.getElementById('suhu').innerText=s+' C';addLog('MATA: Infrared baca ketel - Suhu '+s+' C, Tekanan 2.1 bar');}
+    if(args.alat==='glassmeter'){let v=Math.floor(Math.random()*250);updateVol(v);addLog('MATA: Infrared baca glassmeter - Volume '+v+'L');}
+    if(args.alat==='pusat'){addLog('MATA: ESP32S3 Pusat - Semua node WiFi terkoneksi');}
+    beep(880);
+  }
+  if(tool==='buka_kran'||tool==='tutup_kran'){
+    let map={utama:'kranUtama',uap:'kranUap',dingin:'kranDingin',buang:'kranBuang'};
+    let el=document.getElementById(map[args.kran]);let aksi=tool==='buka_kran'?'DIBUKA':'DITUTUP';
+    el.innerText=aksi+' - Dicatat di LOG';addLog('TANGAN: Kran '+args.kran+' '+aksi+' via WiFi - Hybrid Otomatis/Manual/Remote');beep(880);
+  }
+  if(tool==='set_pwm'){document.getElementById('pwm').innerText=args.nilai+'%';document.getElementById('rpm').innerText=Math.round(args.nilai*38);addLog('TANGAN: Turbin PWM diubah ke '+args.nilai+'% - RPM jadi '+Math.round(args.nilai*38));beep(700);}
+  if(tool==='set_jadwal'){document.getElementById('modeOtak').innerText=args.mode.toUpperCase();document.getElementById('jadwal').innerText=args.mode==='otomatis'?'Cek tiap 2 detik':'Menunggu perintah manual';addLog('OTAK: Mode jadwal diubah ke '+args.mode);beep(880);}
+  if(tool==='pindah_listrik'){document.getElementById('pln').innerText=args.ke;addLog('TANGAN: Listrik pindah ke '+args.ke+' - Pompa pendingin tetap jalan');beep(880);}
+  if(tool==='buzzer'){beep(880);addLog('MULUT: Buzzer Hijau - Bip 1x pelan - Aman');}
+  if(tool==='voice_warning'){
+    if(args.level==='kuning1'){speak('Perhatian, suhu naik, kuning satu');addLog('MULUT: Voice Warning Kuning 1 - Perhatian suhu naik');beep(660);}
+    if(args.level==='merah'){speak('Emergency, stop otomatis total, buka kran, alirkan air dingin ke jambangan');addLog('MULUT: Voice MERAH - STOP OTOMATIS TOTAL - Kran terbuka - Air dingin ke Jambangan ke IPAL');beep(220);}
+  }
+}
 </script>
 </body>
 </html>
