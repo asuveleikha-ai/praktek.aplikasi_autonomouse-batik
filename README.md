@@ -1,3 +1,21 @@
+### GENIOS Guardian - 1 Ecosystem, 1 Host + 5 Node
+
+**HOST - GENIOS Guardian Neural Index** - [Buka Host](https://asuveleikha-ai.github.io/praktek.aplikasi_autonomouse-batik/) - Otak ecosystem. 1 Ecosystem seragam, simulasi di 1 router seperti Qwen di OpenRouter untuk Zindi RAN. Safety Green safe, Yellow warning 1-2-3, Red STOP TOTAL.
+
+### 5 Node - Semua di akun AIchaliveret
+
+**1. Batik Guard 8in1** - [Buka Repo](https://github.com/AIchaliveret/batik-guard-8in1) - Pabrik batik autonomous 8in1. Ketel uap, turbin, katup, suhu, infrared + Meta AI sebagai mata.
+
+**2. Super Secure Bio Healthy** - [Buka Repo](https://github.com/AIchaliveret/super-secure-syst-v23) - Bio Healthy Room. 6 deteksi dalam 1 agent, auto pause kalau bahaya. Untuk mall, pabrik, departemen.
+
+**3. Super Infrared** - [Buka Repo](https://github.com/AIchaliveret/super-infrared) - Sensor full automatic 24 jam. Deteksi manusia tanpa kamera wajah, WiFi-CSI + thermal + CO2 / CO / PM2.5. Live: https://super-infrared-giago2j38xeb3pdqmaxcqb.streamlit.app
+
+**4. IR-7Detik Lensa Infra** - [Buka Repo](https://github.com/AIchaliveret/ir-7detik-lensa-infra) - Deteksi cepat 7 detik. Lensa infra, alarm + respon cepat buat bahaya pabrik.
+
+**5. SaaS SCM + GPS** - [Buka Repo](https://github.com/AIchaliveret/saas-scm-accurate-fashion-market-v3) - Stok, penjualan, marketing, GPS mapping alat microcontroller. Dari pabrik sampai toko ke-track.
+
+
+
 # GENIOS Guardian - Practical Application
 ### Autonomous Factory 8in1 - Mengawasi, Maintaining, Menjaga, Mengendalikan
 
