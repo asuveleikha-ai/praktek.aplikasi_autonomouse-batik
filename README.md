@@ -69,8 +69,27 @@ Pemilik buka HP sudah tahu pabriknya selamat atau tidak.
 
 ### Obyek yang Diamati
 
-Obyek pengamatan Neural Index ini adalah:
-https://github.com/AIchaliveret/batik-guard-8in1
+st.subheader("Obyek yang Diamati - 5 Node")
+st.markdown("""
+**GENIOS-001 Batik Guard 8in1 (Factory) - Obyek Pabrik**
+GitHub: https://github.com/AIchaliveret/batik-guard-8in1
+Demo: https://batik-guard-8in1.streamlit.app/
+
+**GENIOS-002 Super Secure V23 (Bio Healthy Room)**
+GitHub: https://github.com/AIchaliveret/super-secure-syst-v23
+Demo: https://super-secure-syst-v23.streamlit.app/
+
+**GENIOS-003 Super Infrared**
+GitHub: https://github.com/AIchaliveret/super-infrared
+Demo: https://super-infrared-giago2j38xeb3pdqmaxcqb.streamlit.app/
+
+**GENIOS-004 IR-7Detik Lensa Infra**
+GitHub: https://github.com/AIchaliveret/ir-7detik-lensa-infra
+
+**GENIOS-005 SaaS SCM + GPS**
+GitHub: https://github.com/AIchaliveret/saas-scm-accurate-fashion-market-v3
+""")
+st.info("Host ini di akun asuveleikha-ai. Host membuka konektivitas maintenance sebagai observasi pengamatan dan pengendalian atas kuasa pelanggan. 5 Node di atas ada di akun AIchaliveret.")
 
 ### Cara Jalankan
 
