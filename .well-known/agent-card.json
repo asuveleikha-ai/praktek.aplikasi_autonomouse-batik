@@ -1,0 +1,48 @@
+{
+  "name": "GENIOS Guardian - Ecosystem 5 Node",
+  "description": "1 Ecosystem seragam: 1 Host Neural Index + 5 Node. HOST asuveleikha-ai praktek.aplikasi_autonomouse-batik | 1 Batik Guard 8in1 https://github.com/AIchaliveret/batik-guard-8in1 | 2 Super Secure https://github.com/AIchaliveret/super-secure-syst-v23 | 3 Super Infrared https://github.com/AIchaliveret/super-infrared | 4 IR-7Detik https://github.com/AIchaliveret/ir-7detik-lensa-infra | 5 SaaS SCM + GPS https://github.com/AIchaliveret/saas-scm-accurate-fashion-market-v3 | Simulasi di 1 router seperti Qwen di OpenRouter. Safety Green/Yellow/Red STOP TOTAL.",
+  "url": "https://praktekaplikasiautonomouse-batik.streamlit.app/",
+  "version": "1.0.0",
+  "protocolVersion": "0.3.0",
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false
+  },
+  "defaultInputModes": ["text"],
+  "defaultOutputModes": ["text"],
+  "skills": [
+    {
+      "id": "observe_factory",
+      "name": "Observe Factory",
+      "description": "Observe kettle, turbine, valve, 5 node status via 1 ecosystem",
+      "tags": ["factory", "observe"]
+    },
+    {
+      "id": "check_safety",
+      "name": "Check Safety",
+      "description": "Green safe, Yellow warning, Red STOP TOTAL",
+      "tags": ["safety"]
+    },
+    {
+      "id": "control_valve",
+      "name": "Control Valve",
+      "description": "Hybrid auto manual valve control",
+      "tags": ["control"]
+    },
+    {
+      "id": "observe_market",
+      "name": "Observe Market",
+      "description": "Observe MT5, Forex Factory, SCM stock, GPS via router",
+      "tags": ["market", "scm", "gps"]
+    },
+    {
+      "id": "maintenance_report",
+      "name": "Maintenance Report",
+      "description": "Maintenance, stock, sales report",
+      "tags": ["maintenance"]
+    }
+  ],
+  "authentication": {
+    "schemes": []
+  }
+}
