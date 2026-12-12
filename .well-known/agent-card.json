@@ -1,6 +1,6 @@
 {
-  "name": "GENIOS Guardian - Ecosystem 5 Node",
-  "description": "1 Ecosystem seragam: 1 Host Neural Index + 5 Node. HOST asuveleikha-ai praktek.aplikasi_autonomouse-batik | 1 Batik Guard 8in1 https://github.com/AIchaliveret/batik-guard-8in1 | 2 Super Secure https://github.com/AIchaliveret/super-secure-syst-v23 | 3 Super Infrared https://github.com/AIchaliveret/super-infrared | 4 IR-7Detik https://github.com/AIchaliveret/ir-7detik-lensa-infra | 5 SaaS SCM + GPS https://github.com/AIchaliveret/saas-scm-accurate-fashion-market-v3 | Simulasi di 1 router seperti Qwen di OpenRouter. Safety Green/Yellow/Red STOP TOTAL.",
+  "name": "GENIOS Guardian - Practical Application",
+  "description": "GENIOS Guardian - 1 Ecosystem, 1 Host + 5 Node. HOST GENIOS Guardian Neural Index - Otak ecosystem. 1 Ecosystem seragam, simulasi di 1 router seperti Qwen di OpenRouter untuk Zindi RAN. Safety Green safe, Yellow warning 1-2-3, Red STOP TOTAL. 5 Node: 1 Batik Guard 8in1 - Pabrik batik autonomous 8in1, ketel uap, turbin, katup, suhu, infrared + Meta AI sebagai mata. 2 Super Secure Bio Healthy - Bio Healthy Room, 6 deteksi dalam 1 agent, auto pause kalau bahaya. 3 Super Infrared - Sensor full automatic 24 jam, deteksi manusia tanpa kamera wajah, WiFi-CSI + thermal + CO2 / CO / PM2.5. Live: https://super-infrared-giago2j38xeb3pdqmaxcqb.streamlit.app 4 IR-7Detik Lensa Infra - Deteksi cepat 7 detik, lensa infra, alarm + respon cepat buat bahaya pabrik. 5 SaaS SCM + GPS - Stok, penjualan, marketing, GPS mapping alat microcontroller, dari pabrik sampai toko ke-track.",
   "url": "https://asuveleikha-ai.github.io/praktek.aplikasi_autonomouse-batik/",
   "version": "1.0.0",
   "protocolVersion": "0.3.0",
@@ -15,12 +15,12 @@
       "id": "observe_factory",
       "name": "Observe Factory",
       "description": "Observe kettle, turbine, valve, 5 node status via 1 ecosystem",
-      "tags": ["factory", "observe"]
+      "tags": ["factory"]
     },
     {
       "id": "check_safety",
       "name": "Check Safety",
-      "description": "Green safe, Yellow warning, Red STOP TOTAL",
+      "description": "Check Green safe, Yellow warning, Red STOP TOTAL",
       "tags": ["safety"]
     },
     {
@@ -38,7 +38,7 @@
     {
       "id": "maintenance_report",
       "name": "Maintenance Report",
-      "description": "Maintenance, stock, sales report",
+      "description": "Maintenance report, stock, sales report",
       "tags": ["maintenance"]
     }
   ],
